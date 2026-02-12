@@ -1,0 +1,263 @@
+/* 1. display property */
+/* 2. position property */
+/* 3. overflow property  */
+/* 4. float */
+/* 5. flex box */
+/* 6. media query */
+/* 7. tranform */
+/* 8. box sizing */
+
+
+ /* display property */
+ /* basically it helps to change the view like making block element to inline */
+        .text1{
+            /* making it a block element */
+            background-color: aquamarine;
+            display: block;
+        }
+        /* making it inline element */
+        .text2{
+            background-color: lightgray;
+            display: inline;
+        }
+        /* making it inline-block */
+        .text3{
+            background-color: aqua;
+            display: inline-block;
+        }
+        /* making it none means it will not show also removed from the page */
+        /* this works as drop */
+        .text4{
+            background-color: aqua;
+            display: none;
+        }
+        .text5{
+            background-color: aqua;
+            /* similar to display none property but using visibility hidden only the element 
+            hide from the page but the area remains there similar to drop and truncate property in sql */
+            /* this works as truncate */
+            visibility: hidden;
+        }
+         .text6{
+            background-color: aqua;
+        }
+/* -------------------------------------------------------------------------------------------------------------------------------------- */
+/* position property */
+
+.container{
+    background-color: aqua;
+    height: 100px;
+    width: 200px;
+    padding: 4px;
+    margin-top: 5px;
+    /* we need to make relative to apply absolute property */
+    position: relative;
+    overflow: scroll;
+    
+}
+.box{
+    background-color: yellow;
+    height: 50px;
+    width: 50px;
+    /* if we use static then after that no change in position */
+    /* position:static; */
+
+    /* if we use relative then we can change the position by itself */
+    /* position: relative;
+    top: 20px;
+    left: 20px; */
+
+    /* if we use fixed then it is fixed relative to page and that div will be fixed all over the page */
+    /* position:fixed; */
+    /* so we must be careful before using fixed  */
+    /* to make them work together we use absolute in this and relative in parent container */
+
+    /* position: absolute;
+    top: 80px;
+    left: 70px; */
+    /* for making sticky */
+    /* position: sticky; */
+}
+
+/* ------------------------------------------------------------------------------------------------------- */
+/* orverflow property */
+.overflow1{
+    height: 150px;
+    width: 150px;
+    background-color: orange;
+    overflow: scroll;
+}
+/* auto will show the scroll bar only when needed otherwise it will not show any scrollbar */
+.overflow2{
+ height: 150px;
+    width: 150px;
+    background-color: orange;
+    overflow: auto;
+}
+/* it will hide the overflow part */
+.overflow3{
+    height: 150px;
+    width: 150px;
+    background-color: orange;
+    overflow: hidden;
+}
+
+.overflow4{
+    height: 150px;
+    width: 150px;
+    background-color: orange;
+    overflow: visible;
+}
+
+/* ----------------------------------------------------------------- */
+/* flex box */
+.float{
+    padding-top: 10px;
+    text-align: justify;
+}
+.box1{
+    height: 50px;
+    width: 50px;
+    background-color: yellowgreen;
+    float: right;
+    /* float: left; */
+}
+
+/* ------------------------------------------------------------------- */
+/* flex box */
+
+.container2{
+    background-color: black;
+    /* height: 300px;
+    width: 300px; */
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.small-container{
+    height: 60px;
+    width: 60px;
+    color: black;
+    background-color: rgb(235, 202, 42);
+    border: 5px solid rgb(254, 179, 3);
+    border-radius: 5px;
+    margin: 2px;
+    text-align: center;
+}
+
+.container2{
+    /* if we use flex then boxes come in a line */
+    display: flex;
+    flex-direction: column-reverse;
+    flex-direction: column;
+    flex-direction: row-reverse;
+    flex-direction: row;
+    /* giving space or aligning the boxes */
+    justify-content: left;
+    justify-content: space-around;
+    /* adjust the place of boxes according to the size given by us and avcroding to the size of window*/
+    flex-wrap: wrap;
+    /* align the boxes by giving them space */
+    align-content: space-between;
+}
+
+#box1{
+    order: 1;
+    /* takes te full space which left in the container while shrink and increase the length of window */
+    flex-grow: 1;
+}
+#box2{
+    /* giving the order */
+    order: 2;
+    /* when we want to give the width to the box we must have to use flex basis instead of width */
+    flex-basis:200px ;
+    flex-shrink: 2;
+}  
+#box3{
+order: 3;
+/* align the boxes according to need */
+align-self: flex-end;
+}
+
+/* ------------------------------------------------------------------------------------------------------- */
+/* media query */
+@media (max-width : 480px) and (min-width : 720px){
+    .container2{
+        background-color: bisque;
+    }
+}
+
+/* ------------------------------------------------------------------------------------------------------- */
+/* transform */
+/* transform property do not apply on inline elements  */
+.div {
+    border: 2px solid black;
+    background-color: yellow;
+    height: 60px;
+    width: 150px;
+    margin: 4px 0px 4px 0px;
+}
+#myDiv{
+    border: 2px solid black;
+    background-color: yellow;
+    height: 60px;
+    width: 150px;
+    transform: rotate(-30deg);
+    /* using scale we can change the height and width of the div like height is 60 which changed by 120 double of it */
+    /* if we want only change in height then use scaleY and for width use scaleX */
+    /* transform: scale(0.5,2); */
+
+    /* using translate we can change the position of the box similar like we change padding and margin */
+    /* transform: translate(20px,50px); */
+
+    /* for giving a 2D effect use skew*/
+    /* transform: skew(20deg,30deg); */
+}
+
+/* ------------------------------------------------------------------------------------------------------- */
+/* box sizing */
+/* while not using box sizing the padding and border takes their space and box become bigger than original size and creates confusion */
+.box-sizing1{
+    background-color: chocolate;
+    height: 120px;
+    width: 500px;
+    box-sizing: content-box;  /* this is default setting of bpx sizing */
+    border: 5px solid black;
+    padding: 20px;
+}
+
+/* so we use box-sizing with border-box property which adjust the size according to need 
+we use this property initially so that no confusion creates at all */
+.box-sizing2{
+    background-color: plum;
+    height: 120px;
+    width: 500px;
+    box-sizing: border-box;
+    border: 5px solid black;
+    padding: 20px;
+}
+
+/* ------------------------------------------------------------------------------------------------------- */
+/* grid property */
+.gridLayoutContainer{
+    height: 250px;
+    width: 500px;
+    border: 2px solid black;
+    /* grid layout divides the inner boxes size a   ually according to the size of the container */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    /* we can write the above line similarly by writing it like */
+    /* grid-template-columns: repeat(3,1fr); */
+    grid-gap: 10px;     
+    /*we can write the column and row gap separately*/
+    /* column-gap: 10px;
+    row-gap: 10px; */
+}
+.grid1{
+    /* grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 3;
+    grid-column-end: 4; */
+    grid-column: 1/4;
+
+} 

@@ -1,0 +1,242 @@
+/* 1. type of selector */
+/* 2. color */
+/* 3. background concept */
+/* 4. border */
+/* 5. padding and margin */
+/* 6. text */
+/* 7. link */
+/* 8. list */
+/* 9. table */
+
+
+
+
+#external{
+    color: rgb(218, 59, 41);
+}
+/* ---------------------------------------------------------------------------------------------------------- */
+/* selector */
+/* 1. Element selector select all the elements having same name of element */
+/* 2. Class selector(.) specifies a group of similar elements which belongs to same class */
+/* 3. Id selector(#) specifies unique element */
+/* 4. Universal selector(*) gives everthing same styling */
+/* 5. Group selector specifies if many elements need same styling then seperated by comma*/
+
+
+/* ---------------------------------------------------------------------------------------------------------- */
+/* coloring concept*/
+/* In rgb format the last value is alpha which ranges from 0.0 to 1.0 belongs to transparency of the color */
+h4{
+    color: rgb(218, 59, 41);
+}
+/* p{
+    color: blue;
+}
+p{
+    color: #f00;
+} */
+h2{
+    color: #ffffff;
+    
+}
+/* hue means color from 0 to 240 */
+/* saturation means coloring from light to dark in percentage*/
+/* lightness means 0% to 100% means dark in 0% and if 100% means full light */
+
+h3{
+    color: hsl(hue, saturation, lightness);
+}
+
+/* ---------------------------------------------------------------------------------------------------------- */
+/* Background concept
+1. background color can be change of any element
+2. opacity means transparancy of background ranges from 0.0(light) to 1.0(dark)
+3. background-image can be used to add the background image
+4. background-repeat means to defining whether to repeat bg image or not 
+5. background-position means to set background to which side
+6. background-attachment means to fixed/scroll the background of the page.
+7. 
+*/
+body{
+    background-color: #ffffff;
+    opacity: 1.0;
+    background-image: url("Ankit Shar.jpg");
+    /* background-size: cover;             this will cover the whole page by image according to the size of window  */
+    background-repeat: no-repeat;
+    /* background-position: center;        set the backgorund to the center  */
+    /* background-attachment: fixed;       makes the background scrollable or not while scrolling the webpage */
+    /* background-size: 100% 100%;        if we are using image as backgrond and it is bigger in size use this property this will set the size of image according to the page size */
+    background-position: right top;
+    background-attachment: fixed;
+}
+
+/* ---------------------------------------------------------------------------------------------------------- */
+/* border concept 
+1. border-style for giving the style to the border 
+2. border-width :- top right bottom left
+*/
+
+
+#internal{
+    border-style: solid;
+    /* outline-style is similar to border but above the border */
+    outline-style: dotted;
+    outline-color: #f00;
+    outline-width: 2px;
+    border-width: 2px;
+    border-color: aquamarine red blue orange;
+    border-left-style: dotted;
+    border-radius: 5px;
+}
+
+/* ---------------------------------------------------------------------------------------------------------- */
+/* padding and margin */
+#external{
+    border: 1px solid red; /* defines the border */
+    padding: 5px;   /* defines the padding */
+    margin: 5px;    /* defines the margin */
+    width: 100px;
+    height: 20px;
+}
+
+/* ---------------------------------------------------------------------------------------------------------- */
+/* text CSS */
+h1{
+    text-align: center;
+    color:#f00;
+}
+h5{
+    text-align: justify;
+    background-color: black;
+    color: white;
+    margin: 0px;
+    padding: 5px;
+    border: 2px solid rgb(40, 214, 40);
+    /* to change the direction of the text either from ltr or rtl */
+    direction: ltr;
+}
+img.a{
+     vertical-align: sub;    /* used for making sub and super script */
+}
+.paragraph{
+    /* similar to delete tag*/
+    text-decoration: overline;
+    text-decoration: underline;
+    text-decoration: overline underline;
+    text-decoration: none;
+    text-decoration:line-through;
+    text-decoration-color: brown;
+    text-decoration-style: solid;
+    text-decoration-thickness: 2px;
+    
+}
+.transformation{
+    /* transform the text to lower or uppercase or making first word capital */
+    text-transform: capitalize;
+    text-transform: uppercase;
+    text-transform: lowercase;
+    text-indent: 20px; /* first line is shifted to 20px to the right other than the whole paragraph */
+    letter-spacing: -1px; /*spacing between the letters*/
+    word-spacing: 1px;  /*spacing between the words */
+    line-height: 20px; /*spacing between the lines*/
+}
+.textshadow{
+    text-transform: capitalize;
+    text-shadow: 2px 2px 5px red; /*provide the shadow effect we must need to add horizontal and vertical and blur scaling to see the effect*/
+    text-shadow: 0 0 5px red,0 0 3px blue; /*we can add more colors by separating thorugh comma*/
+}
+
+/* ---------------------------------------------------------------------------------------------------------- */
+/* font CSS */
+.font{
+    font-family:monospace;
+    font-size: 20px;
+    font-weight: bolder;
+    font-style: italic;
+    font-style: oblique;
+    font-variant: small-caps;
+}
+/* ---------------------------------------------------------------------------------------------------------- */
+/* link CSS */
+.link1:link{ /*unvisited link*/
+    color: #f00;        /*color the link*/
+}
+ /*visited link*/
+.link1:visited{
+    color: rgb(76, 0, 255);
+}
+.link1:hover{
+    color: aqua;
+    text-decoration: none; 
+    background-color: black;
+}
+.link1:active{ /*while keep on clicking the link*/
+    color: yellow;
+}
+
+.link2{
+    text-decoration: none; /*given default underline removed */
+    background-color: antiquewhite;
+}
+.link3{
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    text-align: center;
+    margin: 10px;
+}
+.link3:hover{
+    background-color: black;
+    color: white;
+}
+/* ---------------------------------------------------------------------------------------------------------- */
+/* list CSS */
+
+.orderedlist{
+    background-color: pink;
+    color: red;
+   list-style-type: upper-alpha;
+   
+   
+}
+.unorderedlist{
+    background-color: pink;
+    margin: 10px;
+    padding: 10px;
+    color: red;
+    list-style-type: square;
+    list-style-image: url('');
+    list-style-position:inside; /*give some difference between list type and content*/
+    list-style-type: none; /*remove markers means the type become null mostly used in links for footer section*/
+}
+ul li{
+    background: aqua;
+    color: blue;
+    margin: 2px;
+}
+
+/* ---------------------------------------------------------------------------------------------------------- */
+/* table CSS */
+table{
+    /*change the width according to the page*/
+    width: 50%;
+    
+}
+table, th, td{
+    border: 2px solid red;
+    background-color: white;
+    /*until this the border are not collapsed so we use border collapsed property*/
+    border-collapse: collapse;
+}
+tr:hover{
+    color: coral;
+}
+th{
+    height: 2px;
+    text-align: right;
+    vertical-align: bottom;
+}
+td{
+    text-align: left;
+}

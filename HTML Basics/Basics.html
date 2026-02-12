@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basics of HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- fab icon -->
+    <link rel="icon" href="html image.png" type="image/x-icon">
+</head>
+<body>
+    <!-- headings -->
+    <h1>heading 1</h1>
+    <h2>heading 2</h2>
+    <h3>heading 3</h3>
+    <h4>heading 4 </h4> 
+    <h5>heading 5 </h5>
+    <h6>heading 6</h6>
+    <hr>
+
+    <!-- paragraphs -->
+    <p>paragraph :- Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur, facere.</p>
+    <hr>
+
+    <!-- Text formatting  -->
+    <pre>for writing text in specific format 
+        like a poem
+    </pre>
+    
+    <b>For keeping bold</b><br>
+    
+    <i>For keeing italic</i><br>
+    
+    <u>underline the text</u><br>
+    
+    <small>keeping text smaller</small><br>
+    
+    <strong>keeping bold for browser and SEO</strong><br>
+    
+    <em>keeing italic for browser</em><br>
+    
+    <mark>highlight the text</mark><br>
+    
+    <del>deleted text which shows it is deleted </del><br>
+    
+    <ins id="about">inserted text with a underline shows it is inserted</ins><br>
+    
+    <sub>subscript text</sub><br>
+    
+    <sup>superscript text</sup>
+    
+    <blockquote cite="https://www.wikipedia.org/">
+        when we copy the content from other website we need to mention 
+        the link, in this block we define the link as an attribute 
+        and content is provided inside it.
+    </blockquote>
+    
+    <q>surround the text with inverted comma</q><br>
+    
+    <abbr title="Computer Sceince and Engineering">CSE</abbr><br>
+    
+    <address>we can mention here the address</address><br>
+    
+    <cite>we can mention here the title like a title of the book</cite> by ankit<br>
+
+    <bdo dir="">by default the text is left to right</bdo><br>
+    
+    <!-- but if we want the text to be from right to left then use direction attribute <br> -->
+    
+    <bdo dir="rtl">tfel ot thgir si txet </bdo><br>
+    
+    <code>we can write the code inside it</code><br>
+
+    <kbd>Ctrl + S</kbd><br>
+
+    <samp>provide output from another program or computer system</samp><br>
+
+    <var>sum = a + b</var>
+    <!-- comments -->
+    <hr>
+
+    <!-- links -->
+    <!-- simple trick specify the link and inside it provide the element which you want to use s link -->
+        <!-- normal link -->
+            <a href="https://www.google.com/">Go to google on same page</a><br>
+        <!-- links with target attribute -->
+            <a href="https://www.google.com/" target="_self">On same page</a><br>
+            <a href="https://www.google.com/" target="_blank">On new page</a><br>
+            <a href="https://www.google.com/" target="_parent">On parent page</a><br>
+            <a href="https://www.google.com/" target="_top">On top page</a><br>
+        <!-- navigating to same page -->
+            <a href="#">this link open same page</a><br>
+        <!-- mailing link -->
+            <a href="mailto:aankitsharma25@gmail.com">mail</a><br>
+        <!-- making image as link -->
+            <a href="https://www.google.com"><img src="Ankit Sharma.jpg" alt="photo" width="50" height="50"></a><br>
+        <!-- navigating to same page different section -->
+            <a href="#about" title="opens about section when you click">this link open about section of this page</a><br>
+        <!-- opening pdf -->
+            <a href="invoice.pdf">pdf</a><br>
+        <!-- downloading pdf or file -->
+            <a href="invoice.pdf" download>download it</a><br>
+        <!-- call on it -->
+            <a href="tel:+919208194776"></a>
+        <!-- making button ato link with other page -->
+            <a href="www.example.com"><button>visit example</button></a>
+    <!-- Absolute URL means other website URL from the web whole address we need to provide in the href attribute-->
+    <!-- Relative URL means URL of your own another file in same folder and we don't need to add the whole URL in href attribute -->
+    <hr>
+
+    <!-- images -->
+    <img src="https://i.natgeofe.com/k/6a6e810e-f236-4fb6-a298-a3d79a004b5d/india-flag.gif?wp=1&w=1084.125&h=630" alt="Indian Flag" height="100" width="180">
+    <img src="Ankit Sharma.jpg" alt="photo" height="100" width="150"> <br>
+    <figure>
+        <img src="Ankit Sharma.jpg" alt="photo" width="50" height="50"><br>
+        <figcaption>this is the photograph</figcaption>
+    </figure>
+
+    <!-- fabicon icon in head tag -->
+    <hr>
+
+    <!-- table -->
+     <table>
+        <tr>z
+            <th>heading 1</th>
+            <th>heading 2</th>
+            <th>heading 3</th>
+        </tr>
+        <tr>
+            <td colspan="2">data 1</td>
+            <td>data 3</td>
+        </tr>
+        <tr >
+            <td>data 1</td>
+            <td rowspan="2">data 2</td>
+            <td>data 3</td>
+        </tr>
+        <tr>
+            <td>data 1</td>
+            <td>data 3</td>
+        </tr>
+     </table>
+
+     <hr>
+
+     <!-- lists -->
+      <!-- Ordered list -->
+    <ol type="1" start="20">
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>item 3</li>
+    </ol>
+    <hr>
+    <!-- unordered list -->
+    <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>item 3</li>
+    </ul>
+    <hr>
+    <!-- definition list -->
+    <dl>
+        <dt>Coffee</dt>
+        <dd>Black drink</dd>
+        <dt>Milk</dt>
+        <dd>White drink</dd>
+    </dl>
+    <hr>
+
+    <!-- div and span -->
+    <div>create a block container</div>
+    <span>create a inline container</span>
+    <hr>
+    
+    <!-- Iframes -->
+    <iframe src="contact.html" frameborder="4" height="100" width="200" title="contact page"></iframe>
+    
+    <!-- youtube link can be added -->
+    <iframe src="https://youtu.be/-p2AE5GMtew?si=BT69WGY_Wu15v484" frameborder="1" height="100" width="200"> </iframe> 
+    <hr>
+
+    <!-- Semantic tags -->
+
+    <section>
+        <h6>hello this is the section</h6>
+    </section>
+
+    <article>
+        <h4>this is article over chrome</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, voluptatibus.</p>
+    </article>
+
+    <header>this is the header</header>
+
+    <footer>this is the footer</footer>
+    
+    <nav>this is navigation most likely contain links </nav>
+    
+    <aside>this is aside part</aside>  
+    
+    <img src="semantic.png" alt="semantic tags" height="100" width="200" >  
+    <hr>
+
+    <!-- symbols -->
+     <p>&euro; &dollar; &amp;</p>
+     <hr>
+
+    <!--audio and video tags -->
+    <video controls muted height="100" width="200">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+    <audio controls autoplay muted>
+        <source src="https://www.w3schools.com/html/horse.ogg">
+        write any alternate text
+    </audio>
+    <hr>
+
+    <!-- form tag -->
+    <form action="" method="get">
+        <fieldset>
+            <legend>personal data</legend>
+        <!-- for of label is to be same as id of input -->
+        <label for="fname">enter first name</label>
+        <input type="text" name="fname" id="fname"><br>
+
+        <label for="number">enter number</label>
+        <input type="number" id="number" step="5"><br>
+
+        <!-- meter tag  -->
+        <meter value="5" min="0" max="10">5 our of 100</meter><br>
+        <meter value="0.5"></meter><br>
+        
+        <!-- showing result -->
+        <!-- <form oninput="sumresult.value = parseInt(A.value) + parseInt(B.value) + parseInt(C.value)">
+        <input type="number" name="A" value="50">+
+        <input type="range" name="B" value="0">+
+        <input type="number" name="C" value="10">
+        Result: <output name="sumresult"></output><br>
+        <input type="submit" value="submit">
+        </form> -->
+
+        <p>Choose your language</p>
+        <!-- radio -->
+        <!-- name attribute help in working or collab together -->
+        <input type="radio" name="one" id="html">
+        <label for="html">HTML</label><br>
+        <input type="radio" id="css" name="one">
+        <label for="css">CSS</label><br><br>
+
+        <!-- checkbox -->
+        <!-- here value must needed to be used -->
+        <input type="checkbox" name="two" id="subject1" value="DSA">
+        <label for="subject1">DSA</label><br>
+        <input type="checkbox" name="two" id="subject3" value="Java">
+        <label for="subject2">Java</label><br>
+        <input type="checkbox" name="two" id="subject3" value="Python">
+        <label for="subject3">Python</label><br><br>
+
+        
+        <!-- By default the size is one and by using multiple we can select multiple values -->
+         <label for="cars"> select a car</label><br>
+        <select name="" id="cars" size="1" multiple>
+            <option value="">volve</option>
+            <option value="">bmx</option>
+            <option value="">honda</option>
+            <option value="">tesla</option>
+        </select><br><br>
+
+        <!-- for the datalist we use the label with list attribute which is same as id attribute of datalist -->
+        <label for="fruit">favourite food</label>
+        <input type="text" id="fruit" list="fruits"><br><br>
+        <datalist id="fruits">
+            <option value="apple"></option>
+            <option value="banana"></option>
+            <option value="guava"></option>
+            <option value="grapes"></option>
+        </datalist>
+
+        <label for="textarea">text area</label><br>
+        <textarea name=" bvcxzmessage" id="textarea" placeholder="write your answer..."></textarea><br><br>
+         
+        <button>click me</button> <br><br>
+
+        <input type="reset" value="reset"><br><br>
+
+        <!-- submit button -->
+        <input type="submit" value="submit "><br>
+        <button disabled> disabled</button>
+        </fieldset>                               
+
+    </form>
+</body>
+</html>
